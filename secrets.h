@@ -1,0 +1,2 @@
+const char WIFI_SSID[] = "TROQUE_PELA_SUA_REDE";
+const char WIFI_PASSWORD[] = "COLOQUE_A_SENHA_DA_SUA_REDE";
